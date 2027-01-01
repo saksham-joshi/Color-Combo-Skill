@@ -21,6 +21,40 @@ Color Combo uses the [Agent Skills](https://agentskills.io/home) format and work
 
 </div>
 
+## Installation
+
+1. Install interactively (choose your target agent & scope):
+```Bash
+npx skills add saksham-joshi/Color-Combo-Skill
+```
+
+2. Install globally (available across all projects):
+
+```Bash
+npx skills add saksham-joshi/Color-Combo-Skill -g
+```
+3. Verify it installed:
+
+```Bash
+npx skills list
+
+# Or globally: 
+
+npx skills ls -g
+```
+---
+
+## Installation for Claude Code (Native Plugin)
+Inside an active Claude Code terminal session, run:
+
+```sh
+/plugin install saksham-joshi/Color-Combo-Skill
+```
+
+Verify: Run `/skills` inside Claude Code to confirm it appears as active.
+
+---
+
 ## Try it
 
 > Use $color-combo-skill to make my booking page feel calmer while keeping the Reserve button easy to find.
