@@ -1,0 +1,4 @@
+interface:
+  display_name: "Color Combo"
+  short_description: "Choose and check palettes for interfaces and graphics"
+  default_prompt: "Use $color-combo-skill to choose accessible colors for my landing page."
